@@ -1,11 +1,27 @@
 @import "tailwindcss";
 
-@theme {
-  --animate-blink: blink 1s steps(2, start) infinite;
-
-  @keyframes blink {
-    to {
-      visibility: hidden;
-    }
+@keyframes blink {
+  to {
+    visibility: hidden;
   }
+}
+
+@keyframes loopDown {
+  0% {
+    transform: translateY(-120vh);
+  }
+
+  100% {
+    transform: translateY(120vh);
+  }
+}
+
+.animate-blink {
+  animation: blink 1s steps(2, start) infinite;
+}
+
+.background-motion-bar {
+  animation: loopDown 9s linear infinite;
+  transform: translateY(-120vh);
+  will-change: transform;
 }
