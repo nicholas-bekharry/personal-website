@@ -8,11 +8,11 @@
 
 @keyframes loopDown {
   0% {
-    transform: translateY(-120vh);
+    transform: translateY(-100vh);
   }
 
   100% {
-    transform: translateY(120vh);
+    transform: translateY(100vh);
   }
 }
 
@@ -21,7 +21,6 @@
 }
 
 .background-motion-bar {
-  animation: loopDown 9s linear infinite;
-  transform: translateY(-120vh);
+  animation: loopDown 5s linear infinite;
   will-change: transform;
 }
