@@ -1,5 +1,16 @@
 @import "tailwindcss";
 
+html {
+  scroll-behavior: smooth;
+}
+
+#about,
+#experience,
+#projects,
+#contact {
+  scroll-margin-top: 5rem;
+}
+
 @keyframes blink {
   to {
     visibility: hidden;
@@ -8,11 +19,11 @@
 
 @keyframes loopDown {
   0% {
-    transform: translateY(-100vh);
+    top: -100%;
   }
 
   100% {
-    transform: translateY(100vh);
+    top: 100%;
   }
 }
 
@@ -22,5 +33,5 @@
 
 .background-motion-bar {
   animation: loopDown 5s linear infinite;
-  will-change: transform;
+  will-change: top;
 }
