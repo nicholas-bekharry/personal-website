@@ -40,7 +40,7 @@ function App() {
             <div className="background-motion-bar absolute left-0 top-0 h-15 w-full rounded-full bg-linear-to-r from-teal-400/70 via-teal-300/80 to-teal-400/70 opacity-15 blur-xl shadow-[0_0_80px_rgba(45,212,191,0.45)]"></div>
           </div>
           {/* HEADER */}
-          <header className="fixed top-0 left-0 z-20 w-full border-b border-slate-800 bg-black">
+          <header className="fixed top-0 left-0 z-20 w-full bg-slate-950 border-b border-slate-800 backdrop-blur-xl transition-all duration-300">
             <div className="w-full flex h-20 items-center justify-between px-4 md:px-10">
               <div className="flex shrink-0 items-center gap-3">
                 <a
@@ -179,7 +179,7 @@ function App() {
             </div>
 
             {/* TERMINAL */}
-            <div className="w-full h-85 md:w-170 md:h-125 bg-gray-900 rounded-2xl border-gray-800 border overflow-hidden font-mono shrink-0">
+            <div className="w-full h-85 md:w-170 md:h-125 bg-gray-900 rounded-2xl  border border-slate-800 overflow-hidden font-mono shrink-0">
               <div className="h-10 w-full bg-gray-950 border-b-2 border-gray-800 flex flex-row items-center p-5 gap-2">
                 <div className="rounded-full bg-red-400 size-3"></div>
                 <div className="rounded-full bg-yellow-400 size-3"></div>
@@ -500,47 +500,15 @@ function App() {
         </div>
         <div className="flex flex-col gap-4 md:gap-0 px-4 md:px-10 mt-5 md:mt-10 ">
           <div className="w-full max-w-7xl mx-auto mt-4 md:px-0 grid grid-cols-1 md:grid-cols-2 gap-3 ">
-            <div className="group flex flex-col gap-4 mx-auto rounded-xl border border-gray-800 bg-gray-900 p-6  hover:-translate-y-1 hover:border-gray-600 transition-all duration-300 hover:shadow-[0px_0px_15px_rgba(45,212,191,0.45)]">
-              <div className="flex items-start justify-between gap-2">
-                <h3 className="font-mono text-lg font-semibold text-white">
-                  Personal Website
-                </h3>
-                <a
-                  href={"https://google.com"}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label="View repository on GitHub"
-                  className="shrink-0 text-gray-400 transition-colors hover:text-white"
-                >
-                  <img src={github} alt="" className="h-5 w-5 invert" />
-                </a>
-              </div>
-
-              <p className="font-mono text-sm leading-relaxed text-gray-400">
-                Developed a personal website to showcase projects and
-                experience.
-                <br></br>
-                <br></br>
-              </p>
-
-              <a
-                href={"https://google.com"}
-                target="_blank"
-                rel="noreferrer"
-                className="flex items-center justify-center gap-2 rounded-lg border border-gray-700 py-2 text-sm text-gray-300 transition-colors hover:border-gray-500 hover:text-white"
-              >
-                <img src={github} alt="" className="h-4 w-4 invert" />
-                View repo
-              </a>
-            </div>
-
             <div className="group flex flex-col h-auto mx-auto gap-4 rounded-xl border border-gray-800 bg-gray-900 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-gray-600  hover:shadow-[0px_0px_15px_rgba(45,212,191,0.45)]">
               <div className="flex items-start justify-between gap-2">
                 <h3 className="font-mono text-lg font-semibold text-white">
                   Username Enumeration via Response Timing
                 </h3>
                 <a
-                  href={"https://google.com"}
+                  href={
+                    "https://github.com/nicholas-bekharry/cybersecurity-writeups/blob/main/writeups/username-enumeration-response-timing-writeup.md"
+                  }
                   target="_blank"
                   rel="noreferrer"
                   aria-label="View repository on GitHub"
@@ -556,7 +524,9 @@ function App() {
               </p>
 
               <a
-                href={"https://google.com"}
+                href={
+                  "https://github.com/nicholas-bekharry/cybersecurity-writeups/blob/main/writeups/username-enumeration-response-timing-writeup.md"
+                }
                 target="_blank"
                 rel="noreferrer"
                 className="flex items-center justify-center gap-2 rounded-lg border border-gray-700 py-2 text-sm text-gray-300 transition-colors hover:border-gray-500 hover:text-white"
@@ -612,14 +582,14 @@ function App() {
                     <span className="flex items-center gap-2">
                       <Mail className="inline-block size-4 mb-0.5 mr-0.5" />
                       <span className="text-teal-400 group-hover:underline">
-                        example@email.com
+                        nicholas.bekharry@yahoo.ca
                       </span>
                     </span>
                     <ArrowUpRight className="size-4 text-gray-600 group-hover:text-teal-400 -translate-x-1 group-hover:translate-x-0 opacity-0 group-hover:opacity-100 transition-all" />
                   </a>
 
                   <a
-                    href="https://linkedin.com/in/example"
+                    href="https://www.linkedin.com/in/nicholas-bekharry-a3055a418"
                     target="_blank"
                     rel="noreferrer"
                     className="group flex items-center justify-between gap-2 rounded px-2 py-2 border border-transparent hover:border-gray-700 hover:bg-gray-800/40 transition-colors"
@@ -631,14 +601,14 @@ function App() {
                         className="inline-block size-4 mb-0.5 mr-0.5"
                       />
                       <span className="text-teal-400 group-hover:underline">
-                        LinkedIn
+                        linkedin.com/nicholas-bekharry
                       </span>
                     </span>
                     <ArrowUpRight className="size-4 text-gray-600 group-hover:text-teal-400 -translate-x-1 group-hover:translate-x-0 opacity-0 group-hover:opacity-100 transition-all" />
                   </a>
 
                   <a
-                    href="https://github.com/example"
+                    href="https://github.com/nicholas-bekharry"
                     target="_blank"
                     rel="noreferrer"
                     className="group flex items-center justify-between gap-2 rounded px-2 py-2 border border-transparent hover:border-gray-700 hover:bg-gray-800/40 transition-colors"
@@ -650,7 +620,7 @@ function App() {
                         className="inline-block size-4 mb-0.5 mr-0.5 invert"
                       />
                       <span className="text-teal-400 group-hover:underline">
-                        GitHub
+                        github.com/nicholas-bekharry
                       </span>
                     </span>
                     <ArrowUpRight className="size-4 text-gray-600 group-hover:text-teal-400 -translate-x-1 group-hover:translate-x-0 opacity-0 group-hover:opacity-100 transition-all" />
