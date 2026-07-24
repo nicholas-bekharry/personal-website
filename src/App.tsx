@@ -270,9 +270,9 @@ function App() {
                 <div className="mt-1 text-white md:mt-0">Recent Graduate</div>
               </div>
               <div className="flex flex-col gap-1 md:block">
-                <div>STACK</div>
+                <div>FOCUS</div>
                 <div className="mt-1 text-white md:mt-0 whitespace-normal">
-                  React, TypeScript, TailwindCSS, Python
+                  Software Engineering, Networking, Penetration Testing
                 </div>
               </div>
             </div>
@@ -304,10 +304,10 @@ function App() {
                 I'm a Computer Science graduate with a background that might
                 seem unconventional for tech. I spent years as a lifeguard,
                 where I saved five people from drowning and helped locate
-                missing children. I also taught swimming lessons, including to
-                autistic and disabled children, which taught me patience,
-                adaptability, and how to communicate clearly under pressure.{" "}
-                <br></br>
+                missing children. I also taught swimming lessons to children of
+                diverse abilities, including autistic and disabled children,
+                which strengthened my patience, adaptability, and ability to
+                communicate clearly under pressure. <br></br>
                 <br></br>
                 That same instinct staying calm, watching for what others miss,
                 and acting fast when it matters is what draws me to
