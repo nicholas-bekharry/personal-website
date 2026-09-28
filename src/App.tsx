@@ -213,7 +213,7 @@ function App() {
                       443/tcp
                     </div>
                     <div className="w-16 md:w-20 whitespace-nowrap">open</div>
-                    <div>home-labs</div>
+                    <div>company-websites</div>
                   </div>
 
                   <div className="flex gap-3 md:gap-5 py-0.5">
@@ -221,20 +221,22 @@ function App() {
                       8080/tcp
                     </div>
                     <div className="w-16 md:w-20 whitespace-nowrap">open</div>
-                    <div>writeups</div>
+                    <div>internal-apps</div>
                   </div>
 
                   <div className="flex gap-3 md:gap-5 py-0.5 pb-2">
                     <div className="w-24 md:w-28 whitespace-nowrap">22/tcp</div>
                     <div className="w-16 md:w-20 whitespace-nowrap">open</div>
-                    <div>job-search</div>
+                    <div>automation</div>
                   </div>
                 </div>
 
                 <div className="text-teal-400 pb-2">
                   $ <span className="text-white">echo $STATUS</span>
                 </div>
-                <div className="text-gray-500 pb-2">OPEN_TO_OPPORTUNITIES</div>
+                <div className="text-gray-500 pb-2">
+                  SOFTWARE_ENGINEER | OPEN_TO_OPPORTUNITIES
+                </div>
                 <div className="w-2.5 h-5 bg-teal-400 animate-blink"></div>
               </div>
             </div>
@@ -267,12 +269,12 @@ function App() {
               </div>
               <div className="flex flex-col gap-1 md:block">
                 <div>ROLE</div>
-                <div className="mt-1 text-white md:mt-0">Recent Graduate</div>
+                <div className="mt-1 text-white md:mt-0">Software Engineer</div>
               </div>
               <div className="flex flex-col gap-1 md:block">
                 <div>FOCUS</div>
                 <div className="mt-1 text-white md:mt-0 whitespace-normal">
-                  Software Engineering, Networking, Penetration Testing
+                  Software Engineering, Full-Stack Development, Cybersecurity
                 </div>
               </div>
             </div>
@@ -287,17 +289,19 @@ function App() {
               </div>
               <div className="flex flex-col gap-1 md:block">
                 <div>STATUS</div>
-                <div className="mt-1 text-white md:mt-0">
-                  <span className="animate-pulse shadow-teal-400 text-teal-400 inline-block mr-1 mb-0.5 shadow-[0px_0px_15px_rgba(45,212,191,0.45)]">
+                <div className="mt-1 text-white md:mt-0 relative">
+                  <span className="animate-pulse shadow-teal-400 text-teal-400 absolute left-0 top-1 md:top-2 shadow-[0px_0px_15px_rgba(45,212,191,0.45)]">
                     <div className="size-2 bg-teal-400 rounded-full"></div>
                   </span>
-                  Actively Job Hunting
+                  <span className="block pl-3">
+                    Software Engineer: <br></br>Oncor Cable Inc.
+                  </span>
                 </div>
               </div>
               <div className="flex flex-col gap-1 md:block">
-                <div>CLEARANCE</div>
+                <div>AVAILABILITY</div>
                 <div className="mt-1 text-white md:mt-0 whitespace-normal">
-                  Open to Full-Time & Internships
+                  Open to New Opportunities
                 </div>
               </div>
               <div className="mt-1 text-gray-400 font-mono text-sm md:text-lg md:col-span-3">
@@ -341,9 +345,50 @@ function App() {
 
               {/* Experience 1 */}
               <div className="flex items-start mt-2 gap-6">
-                <div className="flex flex-col items-center shrink-0">
+                <div className="flex flex-col items-center self-stretch shrink-0">
                   <div className="rounded-full bg-teal-400 size-3 animate-pulse"></div>
-                  <div className="h-25 w-px bg-gray-700 mt-2"></div>
+                  <div className="flex-1 w-px bg-gray-700 mt-2 -mb-2"></div>
+                </div>
+
+                <div className="flex flex-col items-start">
+                  <p className="text-teal-400 font-mono font-medium text-sm md:text-lg">
+                    [2026 - Present]
+                  </p>
+                  <p className="text-white font-sans font-medium text-sm md:text-lg">
+                    Software Engineer
+                  </p>
+                  <p className="text-gray-600 font-mono font-medium text-sm md:text-md">
+                    Oncor Cable Inc., Mississauga, ON
+                  </p>
+                  <ul className="text-gray-400 font-mono font-medium text-sm md:text-md list-disc pl-5 space-y-1 mt-1">
+                    <li>
+                      Built and maintain the company website and internal CRM,
+                      inventory, and pricing applications using React,
+                      TypeScript, Vite, Supabase, and PostgreSQL.
+                    </li>
+                    <li>
+                      Integrated QuickBooks and Bank of Canada APIs to
+                      synchronize business data and support USD/CAD pricing
+                      workflows.
+                    </li>
+                    <li>
+                      Created scheduled n8n automations to keep external data
+                      synchronized and reduce manual work.
+                    </li>
+                    <li>
+                      Manage production applications with Git and GitHub,
+                      troubleshooting issues and delivering new functionality as
+                      requirements evolve.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              {/* Experience 2 */}
+              <div className="flex items-start mt-2 gap-6">
+                <div className="flex flex-col items-center self-stretch shrink-0">
+                  <div className="rounded-full bg-gray-700 size-3"></div>
+                  <div className="flex-1 w-px bg-gray-700 mt-2 -mb-2"></div>
                 </div>
 
                 <div className="flex flex-col items-start">
@@ -364,11 +409,12 @@ function App() {
                 </div>
               </div>
 
-              {/* Experience 2 */}
+              {/* Experience 3 */}
               <div className="flex items-start mt-2 gap-6">
-                <div className="flex flex-col items-center shrink-0">
+                <div className="flex flex-col items-center self-stretch shrink-0">
                   <div className="rounded-full bg-gray-700 size-3"></div>
-                  <div className="h-25 w-px bg-gray-700 mt-2"></div>
+                  <div className="flex-1 w-px bg-gray-700 mt-2 -mb-2"></div>
+                  <div className="rounded-full bg-gray-700 size-3 mt-2"></div>
                 </div>
 
                 <div className="flex flex-col items-start">
@@ -389,12 +435,11 @@ function App() {
                 </div>
               </div>
 
-              {/* Experience 3 */}
+              {/* Experience 4 */}
               <div className="flex items-start mt-2 gap-6">
-                <div className="flex flex-col items-center shrink-0">
+                <div className="flex flex-col items-center self-stretch shrink-0">
                   <div className="rounded-full bg-gray-700 size-3"></div>
-                  <div className="h-25 w-px bg-gray-700 mt-2"></div>
-                  <div className="rounded-full bg-gray-700 size-3 mt-2"></div>
+                  <div className="flex-1 w-px bg-gray-700 mt-2"></div>
                 </div>
 
                 <div className="flex flex-col items-start">
@@ -590,27 +635,28 @@ function App() {
                     <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                     <span className="relative inline-flex size-2 rounded-full bg-emerald-500"></span>
                   </span>
-                  Available for hire
+                  Open to new opportunities
                 </span>
 
                 <h1 className="text-white font-sans font-bold text-2xl md:text-4xl mt-3">
-                  Hiring for an internship or junior role?
+                  Looking for a software engineer?
                 </h1>
                 <p className="text-gray-400 font-mono font-medium text-md md:text-xl mt-2 md:w-xl">
-                  I'm currently looking for opportunities to contribute my
-                  skills and grow as a professional.
+                  I build practical web applications, business systems, and
+                  security-minded solutions. Let's connect to discuss how I can
+                  contribute to your team.
                 </p>
               </div>
 
               {/* Right: contact list */}
               <div className="md:border-l md:border-gray-700 md:pl-12">
                 <p className="text-gray-400 font-mono font-medium text-md md:text-xl mb-2">
-                  contact me at
+                  Let's connect
                 </p>
 
                 <div className="flex flex-col -mx-2">
                   <a
-                    href="mailto:example@email.com"
+                    href="mailto:nicholas.bekharry@yahoo.ca"
                     className="group flex items-center justify-between gap-2 rounded px-2 py-2 border border-transparent hover:border-gray-700 hover:bg-gray-800/40 transition-colors"
                   >
                     <span className="flex items-center gap-2">
