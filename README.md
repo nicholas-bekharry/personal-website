@@ -1,32 +1,71 @@
-# React + TypeScript + Vite
+# Nicholas Bekharry — Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+My personal portfolio website, presenting my software engineering experience, projects, technical skills, and contact information.
 
-Currently, two official plugins are available:
+**[Visit the live website](https://nicholasbekharry.com/)**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![Desktop screenshot of Nicholas Bekharry's portfolio, featuring a dark theme, teal accents, and a terminal-style introduction](docs/screenshot.png)
 
-## React Compiler
+## Built with
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React and TypeScript for the interface and typed content.
+- Tailwind CSS for styling and responsive layouts.
+- Vite for local development and production builds.
+- Lucide React and local SVG assets for icons.
+- Oxlint for linting.
 
-## Expanding the Oxlint configuration
+## Run locally
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+Use Node.js 22.12 or newer and npm. From the repository root:
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```sh
+npm ci
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Open the local URL printed by Vite, usually `http://localhost:5173`. No environment variables, API keys, or backend services are required.
+
+```sh
+npm run build    # Type-check and build the site into dist/
+npm run preview  # Preview the production build locally
+npm run lint     # Check the source with Oxlint
+```
+
+The production output is a static site and can be served from `dist/`.
+
+## Design decisions
+
+- **Dark palette with teal accents:** provides a consistent visual identity, with accent colors drawing attention to navigation, project links, and contact actions.
+- **Terminal-style introduction:** reflects my interest in software and security while keeping the introduction as readable page content. It is decorative rather than an interactive terminal.
+- **Single-page navigation:** lets visitors move directly between my profile, experience, projects, and contact details. A collapsible menu provides navigation on smaller screens.
+- **Section components and typed data:** page sections have their own components, and repeated content lives in data arrays so adding an experience or project does not require copying markup.
+- **Static delivery:** the portfolio needs no server-side application or database. Contact links open email, LinkedIn, or GitHub directly.
+
+## Project structure
+
+```text
+src/
+  App.tsx                     # Page composition and section dividers
+  App.css                     # Tailwind import and shared animation styles
+  components/
+    Header.tsx                # Branding and desktop/mobile navigation
+    Hero.tsx                  # Introduction and terminal presentation
+    About.tsx                 # Personal profile
+    Experience.tsx            # Experience timeline and skills layout
+    ExperienceItem.tsx        # Reusable timeline entry
+    Stack.tsx                 # Skills grid
+    Projects.tsx              # Projects section
+    ProjectCard.tsx           # Reusable project card
+    Contact.tsx               # Contact information and links
+    Footer.tsx                # Copyright and technology credits
+  data/
+    experience.ts             # Typed experience and education entries
+    projects.ts               # Typed project descriptions and GitHub links
+    navigation.ts             # Shared desktop/mobile navigation items
+    skills.ts                 # Skill names and icons
+  assets/                     # Local images and SVGs
+public/                       # Favicon, robots.txt, and sitemap.xml
+docs/screenshot.png           # README screenshot
+```
+
+To update projects or experience, edit the corresponding file in `src/data/`. Edit `src/data/skills.ts` for the skills grid and `src/data/navigation.ts` for navigation links. Profile and contact copy live in their section components.
