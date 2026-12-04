@@ -61,26 +61,30 @@ export default function About() {
             </div>
           </div>
           <div className="mt-1 text-gray-400 font-mono text-sm md:text-lg md:col-span-3">
-            I'm a Computer Science graduate with a background that might seem
-            unconventional for tech. I spent years as a lifeguard, where I saved
-            five people from drowning and helped locate missing children. I also
-            taught swimming lessons to children of diverse abilities, including
-            autistic and disabled children, which strengthened my patience,
-            adaptability, and ability to communicate clearly under pressure.{" "}
+            I'm a Computer Science graduate focused on software engineering and
+            full-stack development. I enjoy breaking down complex problems,
+            understanding how systems fit together, and building reliable,
+            practical software. My interest in cybersecurity also shapes how I
+            approach development, with attention to security and the details that
+            affect the people using a system.
             <br></br>
             <br></br>
-            That same instinct staying calm, watching for what others miss, and
-            acting fast when it matters is what draws me to cybersecurity and
-            software engineering. Threats, like drowning risks, rarely announce
-            themselves; they're caught by someone paying close attention who's
-            trained to react before it's too late. Alongside my CS studies, I
-            worked as a warehouse associate and courier for DHL Express, roles
-            that sharpened my discipline, reliability, and ability to perform
-            under pressure and tight deadlines.<br></br>
+            My experience outside tech has shaped how I work as an engineer.
+            As a lifeguard, I rescued five people from drowning and helped locate
+            missing children, learning to stay calm, assess situations quickly,
+            and act with care. Teaching swimming to children with a range of
+            abilities, including autistic and disabled children, helped me build
+            patience and adapt my communication to each person. Alongside my
+            studies, my work as a warehouse associate and courier for DHL Express
+            taught me to balance priorities and follow through under tight
+            deadlines. I bring those habits to software development: clear
+            communication, thoughtful problem-solving, and ownership of my work.
             <br></br>
-            My focus now is cybersecurity protecting systems with the same
-            vigilance I once used to protect people, and bringing that same
-            sense of responsibility to the world of security.
+            <br></br>
+            I'm looking for software engineering opportunities where I can
+            contribute to useful products, learn from experienced engineers,
+            and grow as a developer. I bring curiosity, a calm approach to
+            challenges, and a commitment to building software people can depend on.
           </div>
         </div>
       </div>
